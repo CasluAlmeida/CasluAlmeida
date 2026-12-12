@@ -6,7 +6,7 @@
 
 Sou **Analista de Sistemas Sênior** com sólida experiência no setor bancário e de crédito. Atualmente, foco na manutenção de sistemas críticos de conta corrente e e-banking, enquanto aprofundo meus conhecimentos em **Análise de Dados** e engenharia de software moderna.
 
-- 🐧 Entusiasta de Linux (Bazzite/KDE).
+- 🐧 Entusiasta de Linux (Pop!_OS/COSMIC).
 - 📍 Maringá, PR.
 
 ---
